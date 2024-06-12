@@ -33,3 +33,14 @@ Elite Market AI is an Expert Advisor powered by one of the most advanced generat
 5. Double-click on add new URL like 'https://www.mql5.com/' and enter http://127.0.0.1:11434, then press the Enter key on your keyboard.
 
 ![mt5_webrequest](https://github.com/officialtradersolutions/elitemarketai/assets/172459714/3b1836eb-babf-43ec-9205-399c3e0e73ac)
+
+
+***
+
+## Disclaimer
+
+Elite Market AI utilizes one of the most advanced generative AI models available today to provide market information and insights. However, due to the nature of generative AI, it is not possible to accurately predict the types of comments or recommendations that will be issued. The information provided by Elite Market AI is for informational purposes only and should not be considered financial advice or investment recommendations.
+
+It is important to emphasize that all operations conducted in the financial market are the sole responsibility of the trader. The trading environment is a high-risk environment, and such operations should only be undertaken by individuals who fully understand the risks involved. Elite Market AI and its developers are not responsible for any financial losses resulting from the use of this software.
+
+Traders should conduct their own analysis and make informed decisions based on their own due diligence and understanding of the market. Any financial losses resulting from the use of information provided by Elite Market AI are the sole responsibility of the trader.
