@@ -50,3 +50,7 @@ Elite Market AI utilizes one of the most advanced generative AI models available
 It is important to emphasize that all operations conducted in the financial market are the sole responsibility of the trader. The trading environment is a high-risk environment, and such operations should only be undertaken by individuals who fully understand the risks involved. Elite Market AI and its developers are not responsible for any financial losses resulting from the use of this software.
 
 Traders should conduct their own analysis and make informed decisions based on their own due diligence and understanding of the market. Any financial losses resulting from the use of information provided by Elite Market AI are the sole responsibility of the trader.
+
+***
+
+Copyright 2024, Official Trader Solutions.
