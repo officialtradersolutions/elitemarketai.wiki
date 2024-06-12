@@ -5,6 +5,7 @@ Elite Market AI is an Expert Advisor powered by one of the most advanced generat
 ## Downloading and Installing a Required Resource
 
 1. Download the executable program from the following link: https://ollama.com/download.
+![ollama_download](https://github.com/officialtradersolutions/elitemarketai/assets/172459714/5e29b8e7-6d54-4771-8029-3b04f15c79ee)
 2. Install it on your computer.
 3. After the installation is complete, open a command prompt on your operating system and run the command: ollama run llama3.
 4. When the execution is finished, restart your computer and try using Elite Market AI again.
