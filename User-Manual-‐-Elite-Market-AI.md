@@ -36,7 +36,7 @@ Elite Market AI is an Expert Advisor powered by one of the most advanced generat
 
 4. Enable the options Allow algorithmic trading and Allow WebRequest for listed URL.
 
-5. Double-click on add new URL like 'https://www.mql5.com/' and enter http://127.0.0.1:11434, then press the Enter key on your keyboard.
+5. Double-click on `add new URL like 'https://www.mql5.com/'` and enter http://127.0.0.1:11434, then press the Enter key on your keyboard.
 
 ![mt5_webrequest](https://github.com/officialtradersolutions/elitemarketai/assets/172459714/3b1836eb-babf-43ec-9205-399c3e0e73ac)
 
