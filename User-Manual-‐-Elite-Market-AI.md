@@ -1,3 +1,7 @@
+![elite_market_ai](https://github.com/officialtradersolutions/elitemarketai/assets/172459714/dee0690e-92da-4677-b117-b37d17a50be7)
+
+***
+
 ## Introduction
 
 Elite Market AI is an Expert Advisor powered by one of the most advanced generative AI models available today. It processes the price data and indicators displayed on the screen, providing the trader with insights into the current market situation, which can be crucial for making informed buy or sell decisions.
