@@ -8,7 +8,7 @@ Elite Market AI is an Expert Advisor powered by one of the most advanced generat
 ![ollama_download](https://github.com/officialtradersolutions/elitemarketai/assets/172459714/5e29b8e7-6d54-4771-8029-3b04f15c79ee)
 2. Install it on your computer.
 ![ollama_programa](https://github.com/officialtradersolutions/elitemarketai/assets/172459714/28ef797e-901a-4781-8cc4-959f490964fd)
-3. After the installation is complete, open a command prompt on your operating system and run the command: ollama run llama3.
+3. After the installation is complete, open a command prompt on your operating system and run the command: `ollama run llama3`.
 4. When the execution is finished, restart your computer and try using Elite Market AI again.
 
 ## Configuring MetaTrader 5
