@@ -16,7 +16,9 @@ Elite Market AI is an Expert Advisor powered by one of the most advanced generat
 
 ![ollama_config](https://github.com/officialtradersolutions/elitemarketai/assets/172459714/c69d86d7-0b18-476c-a86e-c675000c16d4)
 
-4. When the execution is finished, restart your computer and try using Elite Market AI again.
+4. When the execution is finished, restart your computer.
+
+5. The Ollama program must be running while Metatrader is open. If it is not running, locate where it was installed and run the Ollama program.
 
 ## Configuring MetaTrader 5
 
