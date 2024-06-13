@@ -42,9 +42,9 @@ Elite Market AI is an Expert Advisor powered by one of the most advanced generat
 
 6. Drag the Elite Market AI expert advisor onto the chart.
 
-![elite_market_ai_arrastar](https://github.com/officialtradersolutions/elitemarketai/assets/172459714/3aa9c0a2-3686-471e-b4f9-9fa336e2b6d4)
+![elite_market_ai_arrastar](https://github.com/officialtradersolutions/elitemarketai/assets/172459714/58448dd1-2158-4f4a-8637-e45e7cc791a6)
 
-![elite_market_ai_running](https://github.com/officialtradersolutions/elitemarketai/assets/172459714/5e3c1f09-3aec-4f43-a9fa-269985d7c0e1)
+![elite_market_ai_running](https://github.com/officialtradersolutions/elitemarketai/assets/172459714/3ccc3a01-ea01-4c57-9ce6-13ef267ec39f)
 
 7. Good trading ;-)
 
