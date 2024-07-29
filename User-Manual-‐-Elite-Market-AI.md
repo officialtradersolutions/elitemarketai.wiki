@@ -16,7 +16,7 @@ Elite Market AI is an Expert Advisor powered by one of the most advanced generat
 
 3. After the installation is complete, open a command prompt on your operating system and run the command: 
 
-`ollama run llama3`
+`ollama run llama3.1`
 
 ![ollama3 1](https://github.com/user-attachments/assets/52c213a7-9310-4239-906f-3a4817d379e0)
 
