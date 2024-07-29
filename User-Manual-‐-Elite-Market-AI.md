@@ -18,7 +18,7 @@ Elite Market AI is an Expert Advisor powered by one of the most advanced generat
 
 `ollama run llama3`
 
-![ollama_config](https://github.com/officialtradersolutions/elitemarketai/assets/172459714/c69d86d7-0b18-476c-a86e-c675000c16d4)
+![ollama3 1](https://github.com/user-attachments/assets/905c559a-61c0-4cbd-a416-c60a97342c21)
 
 4. When the execution is finished, restart your computer.
 
